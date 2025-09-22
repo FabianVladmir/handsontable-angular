@@ -53,7 +53,7 @@ import { LayoutService } from '../service/layout.service';
     animations: [
         trigger('children', [
             state(
-                'collapsed',
+                'collapseddddd',
                 style({
                     height: '0'
                 })

@@ -50,6 +50,11 @@ export class AppMenu {
                 routerLink: ['/pages'],
                 items: [
                     {
+                        label: 'Handsontable',
+                        icon: 'pi pi-fw pi-table',
+                        routerLink: ['/hands']
+                    },
+                    {
                         label: 'Landing',
                         icon: 'pi pi-fw pi-globe',
                         routerLink: ['/landing']
