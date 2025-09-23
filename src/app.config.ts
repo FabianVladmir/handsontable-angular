@@ -10,7 +10,7 @@ import {
   HotGlobalConfig,
   NON_COMMERCIAL_LICENSE,
 } from "@handsontable/angular-wrapper";
-
+import { registerAllModules } from 'handsontable/registry';
 
 const globalHotConfig: HotGlobalConfig = {
   license: NON_COMMERCIAL_LICENSE,
@@ -18,7 +18,7 @@ const globalHotConfig: HotGlobalConfig = {
   language: "en-US",
   themeName: "ht-theme-main",
 };
-
+registerAllModules();
 
 export const appConfig: ApplicationConfig = {
     providers: [
